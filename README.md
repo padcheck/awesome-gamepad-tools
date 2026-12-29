@@ -42,6 +42,7 @@ A curated list of browser-based gamepad testers, stick drift and deadzone calibr
 - **[BetterJoy](https://github.com/Davidobot/BetterJoy)** — Use Nintendo Switch Pro Controller, Joy-Con, and SNES controllers with Cemu and Windows PC games.
 - **[JoyShockMapper](https://github.com/Electronicks/JoyShockMapper)** — Open-source gyro aiming and flick-stick remapper for PlayStation and Nintendo controllers.
 - **[x360ce](https://github.com/x360ce/x360ce)** — Xbox 360 Controller Emulator mapping legacy DirectInput gamepads to XInput.
+- **[Stickmorph](https://github.com/Lemonchellaa/stickmorph)** — Lightweight open-source Windows app (Rust) that presents DualShock 4-compatible controllers as a virtual Xbox 360 pad over USB/IP, with rumble and lightbar control. Original DualShock 4 and DualSense support is experimental.
 - **[xone](https://github.com/medusalix/xone)** — Linux kernel driver for Xbox One and Xbox Series X|S accessories.
 
 ## W3C Gamepad API & Developer Libraries
